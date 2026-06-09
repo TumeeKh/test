@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Германд.мн — Монголоос Германд ажиллах, суралцах гарын авлага</title>
+  <meta name="description" content="16–40 насны монгол залуучуудад зориулсан Германд ажиллах, суралцах, амьдрах бүрэн мэдээлэл." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav>
+  <div class="page-wrap nav-inner">
+    <div class="nav-logo">
+      <span class="flag">🇲🇳→🇩🇪</span>
+      Германд.мн
+    </div>
+    <div class="nav-links">
+      <button class="nav-link active" data-nav="visa"   onclick="switchTab('visa')">Виз</button>
+      <button class="nav-link"        data-nav="work"   onclick="switchTab('work')">Ажил</button>
+      <button class="nav-link"        data-nav="study"  onclick="switchTab('study')">Сургууль</button>
+      <button class="nav-link"        data-nav="life"   onclick="switchTab('life')">Амьдрал</button>
+      <button class="nav-link"        data-nav="lang"   onclick="switchTab('lang')">Герман хэл</button>
+      <button class="nav-link"        data-nav="about"  onclick="switchTab('about')">Тухай</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<div class="hero">
+  <div class="page-wrap">
+    <h1>Германд амьдрах, ажиллах, суралцах</h1>
+    <p>16–40 насны монгол залуучуудад зориулсан бүрэн гарын авлага. Виз, ажил, сургууль, орон сууц — бүх мэдээлэл нэг дороо. AI туслахаар асуулт тавьж болно.</p>
+    <div class="hero-tags">
+      <span class="tag">✅ 2025 актуал мэдээлэл</span>
+      <span class="tag">🇲🇳 Монгол хэлээр</span>
+      <span class="tag">🤖 AI туслах</span>
+      <span class="tag">🆓 Бүрэн үнэгүй</span>
+    </div>
+  </div>
+</div>
+
+<!-- ===== STATS ===== -->
+<div class="page-wrap">
+  <div class="stats-row">
+    <div class="stat-card">
+      <div class="stat-label">Визийн төрөл</div>
+      <div class="stat-value">8+</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Их сургууль</div>
+      <div class="stat-value">400+</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Бэлдэх хугацаа</div>
+      <div class="stat-value">3–6 сар</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Сургалтын төлбөр</div>
+      <div class="stat-value">~0 €</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== TABS ===== -->
+<div class="tabs-bar">
+  <div class="page-wrap">
+    <div class="tabs-inner">
+      <button class="tab-btn active" data-tab="visa"  onclick="switchTab('visa')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+        Виз &amp; Зөвшөөрөл
+      </button>
+      <button class="tab-btn" data-tab="work"  onclick="switchTab('work')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+        Ажил хайх
+      </button>
+      <button class="tab-btn" data-tab="study" onclick="switchTab('study')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        Суралцах
+      </button>
+      <button class="tab-btn" data-tab="life"  onclick="switchTab('life')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        Амьдрал
+      </button>
+      <button class="tab-btn" data-tab="lang"  onclick="switchTab('lang')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8l6 6"/><path d="M4 14l6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="M22 22l-5-10-5 10"/><path d="M14 18h6"/></svg>
+        Герман хэл
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== MAIN ===== -->
+<main>
+  <div class="page-wrap">
+    <div class="content-grid">
+
+      <!-- LEFT: TAB CONTENTS -->
+      <div>
+
+        <!-- VIZ TAB -->
+        <div id="tab-visa" class="tab-content">
+          <p class="section-title">Визийн төрлүүд</p>
+          <div class="card-grid-3" style="margin-bottom:24px;">
+
+            <div class="visa-card featured" onclick="sendQuestion('Chancenkarte буюу боломжийн карт визийн талаар дэлгэрэнгүй мэдээлэл өг')">
+              <div class="visa-type">✦ Хамгийн түгээмэл</div>
+              <div class="visa-name">Chancenkarte — Боломжийн карт</div>
+              <div class="visa-detail">📅 1 жил ажил хайх зөвшөөрөл</div>
+              <div class="visa-detail">⭐ Оноон дээр тулгуурласан</div>
+              <div class="visa-detail">🆕 2024-аас шинэ хууль</div>
+              <span class="badge badge-blue">2024 шинэ</span>
+            </div>
+
+            <div class="visa-card" onclick="sendQuestion('Германы ажлын виз Arbeitsvisum авахад яг юу хэрэгтэй вэ')">
+              <div class="visa-type">Ажил</div>
+              <div class="visa-name">Ажлын виз (Arbeitsvisum)</div>
+              <div class="visa-detail">📋 Ажлын гэрээ шаардлагатай</div>
+              <div class="visa-detail">🎓 Мэргэжлийн диплом</div>
+              <div class="visa-detail">🗣 B1–B2 герман хэл</div>
+              <span class="badge badge-green">Найдвартай</span>
+            </div>
+
+            <div class="visa-card" onclick="sendQuestion('Германы оюутны виз Studentenvisum авах бүрэн заавар')">
+              <div class="visa-type">Суралцах</div>
+              <div class="visa-name">Оюутны виз (Studentenvisum)</div>
+              <div class="visa-detail">📄 Элсэлтийн баримт</div>
+              <div class="visa-detail">💰 11,904€ blocked account</div>
+              <div class="visa-detail">🗣 B2–C1 хэл</div>
+              <span class="badge badge-blue">Их сургуульд</span>
+            </div>
+
+            <div class="visa-card" onclick="sendQuestion('Ausbildung виз Германд мэргэжлийн сургалтд орох бүрэн мэдээлэл')">
+              <div class="visa-type">Мэргэжил сурах</div>
+              <div class="visa-name">Ausbildung виз</div>
+              <div class="visa-detail">🏢 Компанийн гэрээ</div>
+              <div class="visa-detail">💶 800–1,200€/сар цалин</div>
+              <div class="visa-detail">🗣 B1 хэл хангалттай</div>
+              <span class="badge badge-green">Цалинтай сургалт</span>
+            </div>
+
+            <div class="visa-card" onclick="sendQuestion('Германы хэлний виз Sprachkurs визийн дэлгэрэнгүй')">
+              <div class="visa-type">Хэл суралцах</div>
+              <div class="visa-name">Хэлний виз (Sprachkurs)</div>
+              <div class="visa-detail">📅 90 хоног хүртэл</div>
+              <div class="visa-detail">🏫 Хэлний сургуулийн баримт</div>
+              <div class="visa-detail">➡️ Дараа нь шилжих боломж</div>
+              <span class="badge badge-amber">Богино хугацаа</span>
+            </div>
+
+            <div class="visa-card" onclick="sendQuestion('Германы судлаачийн виз Forschervisum PhD researcher')">
+              <div class="visa-type">Судалгаа</div>
+              <div class="visa-name">Судлаач (Forschervisum)</div>
+              <div class="visa-detail">🎓 Магистр+ боловсрол</div>
+              <div class="visa-detail">🏛 Их сургуулийн урилга</div>
+              <div class="visa-detail">🌐 Англи хэл боломжтой</div>
+              <span class="badge badge-blue">PhD / Research</span>
+            </div>
+
+          </div>
+
+          <p class="section-title">Виз авах алхамууд</p>
+          <div class="step-list">
+            <div class="step-item" onclick="sendQuestion('Германы визэнд ямар бичиг баримт шаардагддаг вэ бүрэн жагсаалт')">
+              <div class="step-num">1</div>
+              <div class="step-body">
+                <div class="step-title">Бичиг баримт бэлдэх</div>
+                <div class="step-desc">Паспорт, диплом, CV, мотивацийн захидал, эрүүл мэндийн даатгал, гэрэл зураг</div>
+              </div>
+              <div class="step-time">2–4 долоо хоног</div>
+            </div>
+            <div class="step-item" onclick="sendQuestion('Улаанбаатар дахь Германы элчин сайдын яаманд цаг хэрхэн захиалах вэ')">
+              <div class="step-num">2</div>
+              <div class="step-body">
+                <div class="step-title">Элчин яаманд цаг захиалах</div>
+                <div class="step-desc">Улаанбаатар дахь Германы элчин яам — visabonn.de эсвэл утсаар цаг авна</div>
+              </div>
+              <div class="step-time">1–3 сар хүлээх</div>
+            </div>
+            <div class="step-item" onclick="sendQuestion('Германы элчин яаманд ярилцлага ямар байдаг вэ яаж бэлдэх вэ')">
+              <div class="step-num">3</div>
+              <div class="step-body">
+                <div class="step-title">Ярилцлага &amp; баримт шалгалт</div>
+                <div class="step-desc">Герман хэлний мэдлэг, санхүүгийн баталгаа, зорилго тодруулна</div>
+              </div>
+              <div class="step-time">30–60 минут</div>
+            </div>
+            <div class="step-item" onclick="sendQuestion('Германд ирсний дараа Aufenthaltstitel яаж авах вэ')">
+              <div class="step-num">4</div>
+              <div class="step-body">
+                <div class="step-title">Германд ирж Aufenthaltstitel авах</div>
+                <div class="step-desc">Ирснийхээ дараа орон нутгийн Ausländerbehörde-д бүртгүүлж оршин суух зөвшөөрөл авна</div>
+              </div>
+              <div class="step-time">4–8 долоо хоног</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- WORK TAB -->
+        <div id="tab-work" class="tab-content">
+          <p class="section-title">Эрэлттэй мэргэжлүүд</p>
+          <div class="card-grid-2" style="margin-bottom:24px;">
+            <div class="card card-clickable" onclick="sendQuestion('Германд сувилагчаар ажиллах диплом нотлуулах бүрэн заавар')">
+              <div class="card-icon">🏥</div>
+              <div class="card-title">Сувилагч &amp; Эмч</div>
+              <div class="card-sub">Хамгийн их дутагдалтай мэргэжил. Монгол дипломоо Германд нотлуулна. Ажил 100% олдоно.</div>
+              <span class="badge badge-red">Маш их эрэлттэй</span>
+            </div>
+            <div class="card card-clickable" onclick="sendQuestion('Германд IT программист ажилд орох LinkedIn, цалин, виз')">
+              <div class="card-icon">💻</div>
+              <div class="card-title">IT &amp; Программист</div>
+              <div class="card-sub">Англи хэлээр ч ажиллаж болно. Цалин 3,500–7,000€/сар. Олон компани Монголоос авдаг.</div>
+              <span class="badge badge-blue">3,500–7,000€/сар</span>
+            </div>
+            <div class="card card-clickable" onclick="sendQuestion('Ausbildung мэргэжлийн сургалтаар Германд ажилд орох бүрэн мэдээлэл')">
+              <div class="card-icon">🔧</div>
+              <div class="card-title">Ausbildung — мэргэжил сурах</div>
+              <div class="card-sub">2–3 жилийн цалинтай сургалт. Цахилгаанчин, механик, тогооч — маш олон мэргэжлээр байдаг.</div>
+              <span class="badge badge-green">Цалинтай сургалт</span>
+            </div>
+            <div class="card card-clickable" onclick="sendQuestion('Германд барилгын ажилчин болж ажиллах виз цалин')">
+              <div class="card-icon">🏗</div>
+              <div class="card-title">Барилга &amp; Үйлдвэр</div>
+              <div class="card-sub">B1 хэлтэй Монголчууд олноор ажилладаг. Хурдан виз авах боломж. 2,500–3,500€/сар.</div>
+              <span class="badge badge-amber">Хурдан виз</span>
+            </div>
+            <div class="card card-clickable" onclick="sendQuestion('Германд ресторан зочид буудалд ажиллах Ausbildung')">
+              <div class="card-icon">👨‍🍳</div>
+              <div class="card-title">Ресторан &amp; Зочид буудал</div>
+              <div class="card-sub">Hospitality — Ausbildung-аар орж болно. Монгол хоолны ресторанууд Берлин, Мюнхенд байдаг.</div>
+              <span class="badge badge-green">Ausbildung боломж</span>
+            </div>
+            <div class="card card-clickable" onclick="sendQuestion('Германд ажлын байр хайх шилдэг сайтууд Indeed StepStone LinkedIn')">
+              <div class="card-icon">🔍</div>
+              <div class="card-title">Ажил хайх сайтууд</div>
+              <div class="card-sub">Indeed.de, StepStone.de, LinkedIn, Make-it-in-Germany.com — шилдэг платформууд.</div>
+              <span class="badge badge-blue">Онлайн хайлт</span>
+            </div>
+          </div>
+
+          <p class="section-title">Ажил хайх алхамууд</p>
+          <div class="step-list">
+            <div class="step-item" onclick="sendQuestion('Германы ажлын байранд CV cover letter яаж бичих вэ')">
+              <div class="step-num">1</div>
+              <div class="step-body">
+                <div class="step-title">Герман хэлбэрийн CV бэлдэх</div>
+                <div class="step-desc">Europass загварын CV, мотивацийн захидал (Anschreiben), дипломын орчуулга</div>
+              </div>
+              <div class="step-time">1–2 долоо хоног</div>
+            </div>
+            <div class="step-item" onclick="sendQuestion('Германы ажил олгогчид онлайн ярилцлагад хэрхэн бэлдэх вэ')">
+              <div class="step-num">2</div>
+              <div class="step-body">
+                <div class="step-title">Онлайн өргөдөл илгээх</div>
+                <div class="step-desc">Indeed, StepStone, LinkedIn-д профайл үүсгэж, "Chancenkarte" эсвэл ажлын гэрээнд өргөдөл гаргана</div>
+              </div>
+              <div class="step-time">Байнгын үйл ажиллагаа</div>
+            </div>
+            <div class="step-item" onclick="sendQuestion('Монгол дипломыг Германд нотлуулах anabin хэрхэн ажилладаг вэ')">
+              <div class="step-num">3</div>
+              <div class="step-body">
+                <div class="step-title">Диплом нотлуулах (Anabin)</div>
+                <div class="step-desc">Монгол дипломоо Германд хүлээн зөвшөөрүүлэх — anabin.kmk.org дээр шалгана</div>
+              </div>
+              <div class="step-time">1–3 сар</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- STUDY TAB -->
+        <div id="tab-study" class="tab-content">
+          <p class="section-title">Суралцах боломжууд</p>
+          <div class="card-grid-2" style="margin-bottom:24px;">
+            <div class="card card-clickable" onclick="sendQuestion('Германы их сургуульд элсэх шаардлага, хэрхэн бүртгүүлэх вэ')">
+              <div class="card-icon">🏛</div>
+              <div class="card-title">Их сургууль (Universität)</div>
+              <div class="card-sub">Ихэнх нь үнэгүй! Зөвхөн улирлын хураамж ~350€. TU Berlin, LMU München, Heidelberg.</div>
+              <span class="badge badge-green">Бараг үнэгүй</span>
+            </div>
+            <div class="card card-clickable" onclick="sendQuestion('Германы Fachhochschule практик их сургуульд элсэх мэдээлэл')">
+              <div class="card-icon">🏢</div>
+              <div class="card-title">Fachhochschule</div>
+              <div class="card-sub">Практик чиглэлтэй. Ажил олоход хялбар. Инженерчлэл, бизнес, дизайн чиглэлүүд.</div>
+              <span class="badge badge-blue">Практик чиглэл</span>
+            </div>
+            <div class="card card-clickable" onclick="sendQuestion('DAAD тэтгэлэг монгол оюутнуудад хэрхэн авах вэ')">
+              <div class="card-icon">🏆</div>
+              <div class="card-title">DAAD тэтгэлэг</div>
+              <div class="card-sub">Германы хамгийн том тэтгэлэг — бакалавр, магистр, PhD. Монголчуудад тусгай квот байдаг.</div>
+              <span class="badge badge-amber">Өрсөлдөөнтэй</span>
+            </div>
+            <div class="card card-clickable" onclick="sendQuestion('Германы Ausbildung мэргэжлийн сургалт ямар давуу талтай вэ')">
+              <div class="card-icon">📜</div>
+              <div class="card-title">Ausbildung мэргэжлийн сургууль</div>
+              <div class="card-sub">2–3 жил. Цалин авч суралцана. Сувилагч, цахилгаанчин, механик — маш их эрэлттэй.</div>
+              <span class="badge badge-green">Цалин авна</span>
+            </div>
+          </div>
+
+          <p class="section-title">Элсэлтийн алхамууд</p>
+          <div class="step-list">
+            <div class="step-item" onclick="sendQuestion('Герман хэл B2 C1 сурах хамгийн хурдан арга')">
+              <div class="step-num">1</div>
+              <div class="step-body">
+                <div class="step-title">Герман хэл сурах — B2/C1</div>
+                <div class="step-desc">Их сургуульд B2–C1 шаардлагатай. Монголд Goethe-Institut-д сурч болно.</div>
+              </div>
+              <div class="step-time">6–12 сар</div>
+            </div>
+            <div class="step-item" onclick="sendQuestion('uni-assist дээр Германы их сургуульд өргөдөл яаж гаргах вэ')">
+              <div class="step-num">2</div>
+              <div class="step-body">
+                <div class="step-title">uni-assist.de дээр өргөдөл</div>
+                <div class="step-desc">Олонх их сургуулийн гадаадын оюутны өргөдлийг uni-assist боловсруулдаг.</div>
+              </div>
+              <div class="step-time">3–4 сар өмнө</div>
+            </div>
+            <div class="step-item" onclick="sendQuestion('Германы оюутны визэнд blocked account Sperrkonto яаж нээх Fintiba Coracle')">
+              <div class="step-num">3</div>
+              <div class="step-body">
+                <div class="step-title">Blocked account (Sperrkonto) нээх</div>
+                <div class="step-desc">11,904€ (2025) байршуулах. Fintiba, Coracle, Deutsche Bank дээр нээж болно.</div>
+              </div>
+              <div class="step-time">2–3 долоо хоног</div>
+            </div>
+            <div class="step-item" onclick="sendQuestion('Германд ирсний дараа оюутан юу хийх ёстой вэ Anmeldung TK даатгал')">
+              <div class="step-num">4</div>
+              <div class="step-body">
+                <div class="step-title">Германд ирж бүртгүүлэх</div>
+                <div class="step-desc">Anmeldung, TK эрүүл мэндийн даатгал, оюутны карт, банкны данс нээх.</div>
+              </div>
+              <div class="step-time">Ирснийхээ 1-р долоо хоног</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- LIFE TAB -->
+        <div id="tab-life" class="tab-content">
+          <p class="section-title">Амьдралын зардал &amp; практик мэдээлэл</p>
+          <div class="card-grid-2" style="margin-bottom:24px;">
+            <div class="card card-clickable" onclick="sendQuestion('Германы хотуудад орон сууц түрээслэх үнэ харьцуулга WG хувааж амьдрах')">
+              <div class="card-icon">🏠</div>
+              <div class="card-title">Орон сууц</div>
+              <div class="card-sub">Мюнхен 1,200–1,800€ · Берлин 800–1,400€ · Лейпциг 500–900€. WG (хамтрал) хямдарна.</div>
+              <span class="badge badge-amber">Хотоос хамаарна</span>
+            </div>
+            <div class="card card-clickable" onclick="sendQuestion('Германд эрүүл мэндийн даатгал TK AOK Barmer сонгох яаж бүртгүүлэх')">
+              <div class="card-icon">🏥</div>
+              <div class="card-title">Эрүүл мэндийн даатгал</div>
+              <div class="card-sub">Оюутан: ~120€/сар · Ажилтан: цалингийн 14.6% · TK, AOK, Barmer — гол компаниуд.</div>
+              <span class="badge badge-red">Заавал шаардлагатай</span>
+            </div>
+            <div class="card card-clickable" onclick="sendQuestion('Deutschlandticket 49 евро тийз хэрхэн авах ашиглах')">
+              <div class="card-icon">🚆</div>
+              <div class="card-title">Нийтийн тээвэр</div>
+              <div class="card-sub">Deutschlandticket: 49€/сар — бүх Германы нийтийн тээвэр. Оюутнуудад хямдарсан байдаг.</div>
+              <span class="badge badge-green">49€/сар бүх Герман</span>
+            </div>
+            <div class="card card-clickable" onclick="sendQuestion('Германд Anmeldung бүртгэл яаж хийх юу авч явах вэ')">
+              <div class="card-icon">📋</div>
+              <div class="card-title">Anmeldung — бүртгэл</div>
+              <div class="card-sub">Ирснийхээ дараа 14 хоногт Bürgeramt-д заавал бүртгүүлнэ. Бүх зүйлийн үндэс.</div>
+              <span class="badge badge-red">14 хоногт заавал</span>
+            </div>
+            <div class="card card-clickable" onclick="sendQuestion('Германд банкны данс нээх N26 Revolut Sparkasse харьцуулга')">
+              <div class="card-icon">🏦</div>
+              <div class="card-title">Банкны данс</div>
+              <div class="card-sub">N26, Revolut — онлайн хурдан. Deutsche Bank, Sparkasse — уламжлалт. Anmeldung-аас хойш нээнэ.</div>
+              <span class="badge badge-blue">Онлайн хамгийн хурдан</span>
+            </div>
+            <div class="card card-clickable" onclick="sendQuestion('Германд монгол хүмүүсийн нийгэмлэг клуб байдаг уу Берлин Мюнхен')">
+              <div class="card-icon">🤝</div>
+              <div class="card-title">Монгол нийгэмлэг</div>
+              <div class="card-sub">Берлин, Мюнхен, Гамбургт монгол оюутнуудын клубууд, Facebook бүлгүүд идэвхтэй байдаг.</div>
+              <span class="badge badge-green">Монгол хүмүүс байна</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- LANG TAB -->
+        <div id="tab-lang" class="tab-content">
+          <p class="section-title">Герман хэлний түвшин</p>
+          <div class="step-list" style="margin-bottom:24px;">
+            <div class="step-item" onclick="sendQuestion('A1 A2 герман хэл сурах хамгийн сайн арга апп материал')">
+              <div class="step-num">A1</div>
+              <div class="step-body">
+                <div class="step-title">Анхан шат — үндсэн харилцаа</div>
+                <div class="step-desc">Мэндчилгээ, тооцоо, өдөр тутмын үг. Duolingo, YouTube "Deutsch für Euch" хэрэглэнэ.</div>
+              </div>
+              <div class="step-time">1–2 сар</div>
+            </div>
+            <div class="step-item" onclick="sendQuestion('A2 герман хэл Goethe шалгалт хэрхэн бэлдэх')">
+              <div class="step-num">A2</div>
+              <div class="step-body">
+                <div class="step-title">Суурь — өдөр тутмын амьдрал</div>
+                <div class="step-desc">Дэлгүүр, эмнэлэг, ажлын газрын харилцаа. Goethe A2 шалгалт өгч болно.</div>
+              </div>
+              <div class="step-time">2–3 сар</div>
+            </div>
+            <div class="step-item" onclick="sendQuestion('B1 герман хэл Goethe шалгалтад хэрхэн бэлдэх материал')">
+              <div class="step-num">B1</div>
+              <div class="step-body">
+                <div class="step-title">Дунд — Ausbildung, ажлын хамгийн бага шаардлага</div>
+                <div class="step-desc">Ихэнх ажил, Ausbildung-д B1 хангалттай. Goethe B1 виз авахад хэрэгтэй.</div>
+              </div>
+              <div class="step-time">3–4 сар</div>
+            </div>
+            <div class="step-item" onclick="sendQuestion('B2 герман хэл сурах TestDaF DSH шалгалт их сургуульд')">
+              <div class="step-num">B2</div>
+              <div class="step-body">
+                <div class="step-title">Дунд дээд — их сургуулийн хамгийн бага шаардлага</div>
+                <div class="step-desc">Олонх их сургуулийн шаардлага. TestDaF, DSH шалгалт өгнө.</div>
+              </div>
+              <div class="step-time">4–6 сар</div>
+            </div>
+            <div class="step-item" onclick="sendQuestion('C1 герман хэл эмч сувилагч мэргэжлийн диплом нотлуулахад хэрэгтэй')">
+              <div class="step-num">C1</div>
+              <div class="step-body">
+                <div class="step-title">Дэвшилтэт — мэргэжлийн, академик</div>
+                <div class="step-desc">Эмч, сувилагч, хуульчийн мэргэжил нотлуулахад C1 шаардлагатай.</div>
+              </div>
+              <div class="step-time">6–9 сар</div>
+            </div>
+          </div>
+
+          <p class="section-title">Хаана сурах вэ</p>
+          <div class="card-grid-2">
+            <div class="card card-clickable" onclick="sendQuestion('Goethe Institut Монгол улс Улаанбаатар герман хэлний курс хэрхэн бүртгүүлэх')">
+              <div class="card-icon">🏫</div>
+              <div class="card-title">Goethe-Institut Монгол</div>
+              <div class="card-sub">Улаанбаатар дахь албан ёсны Германы хэлний институт. Олон улсад хүлээн зөвшөөрөгдсөн гэрчилгээ.</div>
+              <span class="badge badge-blue">Албан ёсны</span>
+            </div>
+            <div class="card card-clickable" onclick="sendQuestion('Герман хэл сурах үнэгүй апп сайт Duolingo Deutsche Welle Babbel')">
+              <div class="card-icon">📱</div>
+              <div class="card-title">Үнэгүй онлайн материал</div>
+              <div class="card-sub">Duolingo, Deutsche Welle (dw.com/learn-german), Babbel — A1-аас C1 хүртэл бүгд байна.</div>
+              <span class="badge badge-green">Үнэгүй</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ABOUT TAB -->
+        <div id="tab-about" class="tab-content">
+          <div class="card" style="max-width:560px;">
+            <h2 style="font-size:18px;font-weight:600;margin-bottom:12px;">Германд.мн гэж юу вэ?</h2>
+            <p style="font-size:14px;color:var(--text-secondary);line-height:1.7;margin-bottom:16px;">
+              Монгол улсын ерөнхий боловсролын сургууль төгссөн 16–40 насны залуучуудад Германд ирж ажиллах, суралцах, амьдрах талаарх бүх төрлийн мэдээллийг нэгтгэсэн нээлттэй платформ.
+            </p>
+            <p style="font-size:14px;color:var(--text-secondary);line-height:1.7;margin-bottom:16px;">
+              Мэдээлэл нь <strong>make-it-in-germany.com</strong>, <strong>bamf.de</strong>, <strong>daad.de</strong>, <strong>goethe.de</strong> зэрэг найдвартай эх сурвалжид тулгуурладаг. AI туслах нь Claude (Anthropic)-д суурилсан.
+            </p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <span class="badge badge-green">✅ 100% үнэгүй</span>
+              <span class="badge badge-blue">🔄 Тогтмол шинэчлэгддэг</span>
+              <span class="badge badge-blue">🤖 AI-powered</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /left -->
+
+      <!-- RIGHT: AI PANEL -->
+      <aside class="ai-panel">
+        <div class="ai-box">
+          <div class="ai-header">
+            <div class="ai-dot" id="ai-dot"></div>
+            AI туслах
+          </div>
+          <div class="ai-body" id="ai-result">
+            <p class="ai-placeholder">Сэдэв дээр дарах эсвэл доор асуултаа бичнэ үү. Виз, ажил, сургууль, амьдрал — бүх асуултад хариулна.</p>
+          </div>
+          <div class="quick-qs">
+            <button class="quick-q" onclick="sendQuestion('Германд ажиллахад ямар виз хэрэгтэй вэ, хаанаас эхлэх вэ')">→ Хаанаас эхлэх вэ?</button>
+            <button class="quick-q" onclick="sendQuestion('Германд монгол хүн дундажаар хэдэн цалин авдаг вэ')">→ Цалингийн хэмжээ?</button>
+            <button class="quick-q" onclick="sendQuestion('Германы их сургуульд үнэгүй суралцах боломж байдаг уу')">→ Үнэгүй сурч болох уу?</button>
+            <button class="quick-q" onclick="sendQuestion('Германд очихын тулд хамгийн багадаа хэдэн хугацаа хэрэгтэй вэ')">→ Хэр хурдан очиж болох вэ?</button>
+            <button class="quick-q" onclick="sendQuestion('Германы Ausbildung мэргэжлийн сургалт яг юу вэ давуу тал нь юу вэ')">→ Ausbildung гэж юу вэ?</button>
+          </div>
+          <div class="ai-ask">
+            <input type="text" id="ai-input" placeholder="Асуулт бичнэ үү..." />
+            <button id="ai-send">Асуух</button>
+          </div>
+        </div>
+      </aside>
+
+    </div><!-- /content-grid -->
+  </div>
+</main>
+
+<footer>
+  <div class="page-wrap">
+    Германд.мн — Монгол залуучуудад зориулсан нээлттэй платформ · Claude AI-аар ажилладаг · 2025
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
